@@ -1,0 +1,90 @@
+/* Warna Biru Lucu */
+:root {
+    --primary-blue: #A0C4FF; /* Baby Blue */
+    --secondary-blue: #BDE0FE; /* Pastel Blue */
+    --accent-color: #FFC3A0; /* Sentuhan Orange Peach untuk kontras */
+    --text-color: #333366;
+    --background-color: #F8F8FF; /* Hampir Putih */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: var(--primary-blue);
+    padding: 20px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+    text-shadow: 2px 2px var(--secondary-blue); /* Efek lucu */
+}
+
+/* Kontainer Galeri */
+.gallery-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px; /* Sudut membulat yang imut */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Area Gambar Utama */
+.main-image-area {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: var(--secondary-blue); /* Bingkai biru muda */
+    border-radius: 15px;
+}
+
+.main-image {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 5px solid var(--primary-blue); /* Border tebal imut */
+}
+
+/* Area Thumbnail */
+.thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+    border-top: 2px dashed var(--primary-blue); /* Garis putus-putus lucu */
+}
+
+.thumb {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px; /* Membuat gambar berbentuk lingkaran */
+    border: 3px solid var(--primary-blue);
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s; /* Transisi untuk efek */
+}
+
+.thumb:hover {
+    transform: scale(1.1); /* Efek membesar saat di-hover */
+    border-color: var(--accent-color); /* Perubahan warna border */
+}
+
+/* Responsif sederhana */
+@media (max-width: 600px) {
+    .thumbnails {
+        flex-wrap: wrap;
+    }
+    .thumb {
+        width: 60px;
+        height: 60px;
+    }
+}
